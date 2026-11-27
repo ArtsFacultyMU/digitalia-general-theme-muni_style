@@ -853,10 +853,16 @@ div.block-views-blockstats-content-block-2 {
   align-content: center;
 }
 
-:is (div.block-views-blockdigitalia-statistics-block-1,
+:is(div.block-views-blockdigitalia-statistics-block-1,
 div.block-views-block-homepage-statistics-block-1,
-div.block-views-blockstats-content-block-2) .block .content {
-  margin:0;
+div.block-views-blockstats-content-block-2) div.content {
+  margin: 0;
+}
+
+:is(div.block-views-blockdigitalia-statistics-block-1,
+div.block-views-block-homepage-statistics-block-1,
+div.block-views-blockstats-content-block-2) div.content div.view-content {
+  padding-top: 0;
 }
 
 
